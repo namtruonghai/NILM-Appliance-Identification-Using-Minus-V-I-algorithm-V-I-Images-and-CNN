@@ -4,7 +4,7 @@ NILM Appliance Identification Using Minus V-I algorithm, V-I Images and CNN
 # This project implements an appliance identification system based on Non-Intrusive Load Monitoring (NILM).
 
 # There are over all 5 step in the whole system:
-
+```text
 Step 1: Measuring the raw data
 In train_test_data/raw_data
     There are 26 data files.
@@ -31,7 +31,7 @@ Step 4: Input into machine Learning models
 
 Step 5: Data augmentation
     From the training data, use various data augmentation techniques to increase the training data to improve performance on the test data.
-
+```
 
 # This project aims to achieve three objectives:
 
@@ -41,7 +41,6 @@ Step 5: Data augmentation
 
 3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements.
 
-<<<<<<< HEAD
 
 # This project aim to do three objectives:
 
