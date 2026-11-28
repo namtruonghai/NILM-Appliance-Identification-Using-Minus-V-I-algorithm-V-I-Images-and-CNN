@@ -146,14 +146,12 @@ Random affine get the highest result without using convolution layers with model
 Bluring the image get the lowest result so without convolution model
 
 
-12. Organizing and commenting the code
+12. Organizing and commenting the code (Doing)
 
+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
 
+13. Make training testing video
 
-13. Make fake sensor
+14. Fix written paper so that it match project
 
-14. Make training testing video
-
-15. Fix written paper so that it match project
-
-16. Make presentation
+15. Make presentation

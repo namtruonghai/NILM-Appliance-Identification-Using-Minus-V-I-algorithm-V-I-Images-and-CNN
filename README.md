@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 NILM Appliance Identification Using Minus V-I algorithm, V-I Images and CNN
 # 1. Project Overview
 # This project implements an appliance identification system based on Non-Intrusive Load Monitoring (NILM).

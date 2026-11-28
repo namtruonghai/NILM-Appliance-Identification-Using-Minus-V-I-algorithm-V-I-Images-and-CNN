@@ -86,7 +86,7 @@ class DataCreator:
 
     def test_testing_data(self, label=3, n_samples=10):
         """
-        Plotting testing dataset:
+        Plotting testing dataset
         Input:
             Label: Label/Appliance V-I trajectory that want to samples
             n_samples: Number of samples
