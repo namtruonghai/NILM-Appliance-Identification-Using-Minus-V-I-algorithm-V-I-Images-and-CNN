@@ -148,8 +148,6 @@ Bluring the image get the lowest result so without convolution model
 
 12. Organizing and commenting the code (Doing)
 
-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
-
 13. Make training testing video
 
 14. Fix written paper so that it match project
