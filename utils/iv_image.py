@@ -93,18 +93,38 @@ def I_V_image_binary(In, Un, N = 16, speed = 1):
     matrix = matrix.astype(np.int16)
     return matrix
 
-def I_V_image_black_white(In, Un, N = 16, speed = 1):
+
+def I_V_image_black_white(In, Un, N=16, speed=1):
+    """
+    Converts voltage and current measurements into a V-I trajectory image.
+
+    Args:
+        In (array-like): Current measurement samples.
+        Un (array-like): Voltage measurement samples.
+        N (int): Half of the output image dimension. Default is 16.
+        speed (int): Step size between consecutive measurement samples.
+
+    Returns:
+        matrix (numpy.ndarray): V-I trajectory image with a resolution
+                                of (2N+1) x (2N+1).
+    """
+
     I_t = np.array(In)
     V_t = np.array(Un)
+
     matrix = np.zeros((2*N+1, 2*N+1), dtype=float)
+
     I_max = max(abs(I_t))
     V_max = max(abs(V_t))
+
     delta_I = I_max/N
     delta_V = V_max/N
-    for k in range(0,max(len(V_t),len(I_t))-speed,speed):
+
+    for k in range(0, max(len(V_t), len(I_t))-speed, speed):
         v1, i1 = V_t[k], I_t[k]
         v2, i2 = V_t[k+speed], I_t[k+speed]
 
+        # Convert measurements into pixel coordinates.
         v1 = int(np.round(v1/delta_V)+N) if V_max!=0 else 0
         v2 = int(np.round(v2/delta_V)+N) if V_max!=0 else 0
         i1 = int(np.round(i1/delta_I)+N) if I_max!=0 else 0
@@ -116,12 +136,16 @@ def I_V_image_black_white(In, Un, N = 16, speed = 1):
             v_interp, i_interp = interpolate_points(v1, i1, v2, i2, num_interp_points)
         else:
             v_interp, i_interp = np.array([v1, v2]), np.array([i1, i2])
-                        
+
+        # Draw the interpolated trajectory on the image.
         for v, i in zip(v_interp, i_interp):
             v = int(np.round(v))
             i = int(np.round(i))
             matrix[i, v] = 255
+
+
     matrix = matrix.astype(np.int16)
+
     for e in range(4):
         for i in range(2*N+1):
             for j in range(2*N+1):
@@ -130,5 +154,6 @@ def I_V_image_black_white(In, Un, N = 16, speed = 1):
                     for dx, dy in [(1, 0), (-1, 0), (0, 1), (0, -1)]:
                         if 0 <= i + dx < 2*N + 1 and 0 <= j + dy < 2*N + 1:
                             neighrbor.append(matrix[i + dx, j + dy])
-                    matrix[i, j] = np.round((2/(e+2) * np.mean(neighrbor) if neighrbor else matrix[i, j]))     
+                    matrix[i, j] = np.round((2/(e+2) * np.mean(neighrbor) if neighrbor else matrix[i, j]))
+
     return matrix

@@ -7,7 +7,7 @@ sys.path.append("..")
 from utils.IV_equation import MinusIV
 import torch
 import torch.nn.functional as F
-from utils.CNN_model import CNN_TwoBranch_1
+from utils.CNN_model import CNN_TwoBranch_4, CNN_General
 from  pathlib import Path
 
 PROJECT_ROOT = Path.cwd().parent
@@ -25,18 +25,16 @@ class FullSystem:
         self.matrix_minus, self.Power_mean = tru_iv.IV_minus_img(start_file_minuend = start_1, start_file_subtrahend = start_2)
         if self.Power_mean < 15:
             return np.array([7]), np.array([100.0])
-        self.Power_mean = np.array(self.Power_mean).reshape(-1, 1)
         self.matrix_minus = np.array(self.matrix_minus).reshape(-1, 1, 33, 33)
-        X1_tensor = torch.tensor(self.Power_mean, dtype=torch.float32)
         X2_tensor = torch.tensor(self.matrix_minus, dtype=torch.float32)
-        model = CNN_TwoBranch_1(num_classes=7)
+        model = model = CNN_General(num_classes=5, model_number=4)
         checkpoint_path = os.path.join(self.model_dir, "model_elastic_distortion/cnn_model_4_elastic distortion.pth")
         checkpoint = torch.load(checkpoint_path)
         model.load_state_dict(checkpoint["model_state_dict"])
         model.eval()
 
         with torch.no_grad():
-            outputs = model(X1_tensor, X2_tensor)
+            outputs = model(X2_tensor)
             probs = F.softmax(outputs, dim=1)
             confidences = torch.max(probs, dim=1).values * 100
             confidences = confidences.numpy()

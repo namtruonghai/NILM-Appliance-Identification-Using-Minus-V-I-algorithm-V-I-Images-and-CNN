@@ -8,6 +8,10 @@ from utils.Map_IV import MapIV_2
 from scipy.signal import savgol_filter
 
 class MinusIV:
+    """
+    V-I image minus algorithm module.
+    Using two normalized interpolated data from MapIV module then applying minus algorithm on both data to perform the algorithm.
+    """
     def __init__(self, file, N = 16, num_map = 200, plot = False, num_cycle = 20, data_augmented = False):
         self.file = file
         self.N = N
@@ -70,6 +74,13 @@ class MinusIV:
         return np.array(current_smoothed), np.array(voltage_smoothed)
 
     def flip_I_V(self, In, Un):
+        """
+        Flipping V-I image to match to direction of the training set
+        Input:
+            In, Un: Instantaneous Current and Voltage
+        Output:
+            V-I image matrix flatten: ndarray
+        """
         In = np.array(In)
         Un = np.array(Un)
         min_index = np.argmin(Un)

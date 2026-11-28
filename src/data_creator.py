@@ -10,7 +10,8 @@ from pathlib import Path
 import random
 import cv2
 
-PROJECT_ROOT = Path.cwd().parent  # src -> I_V_combining
+# Defining project folder and project root
+PROJECT_ROOT = Path.cwd().parent
 data_info = "data/raw_data/test_data_info.csv"
 train_data = "data/train"
 test_data = "data/test"
@@ -21,6 +22,7 @@ train_data = PROJECT_ROOT/train_data
 test_data = PROJECT_ROOT/test_data
 data_dir = PROJECT_ROOT/data_dir
 
+# Initiating device list and device label
 device_list = ["fan", "fridge", "fruit juicer", "hair drier", "computer charger"]
 
 device_dict = {
@@ -36,7 +38,10 @@ label_dict = {v.lower(): k for k, v in device_dict.items()}
 class DataCreator:
     """
     Data creator class.
-    Used to create train and test data. To test the model first.
+    There main function:
+        Create training dataset Testing dataset.
+        Create data augmentation function
+        Plotting sample from training and testing dataset
     """
     
     def __init__(self, data_info = data_info, train_folder = train_data, test_folder = test_data, data_augmented = "binary"):
@@ -49,6 +54,9 @@ class DataCreator:
         self.data_augmented = data_augmented
     
     def create_test_set(self):
+        """
+        Create testing dataset.
+        """
         all_lines = []
         
         for idx , row in self.info_df.iterrows():
@@ -77,6 +85,12 @@ class DataCreator:
                 all_data_df.to_csv(os.path.join(self.test_folder, "test_data_blur.csv"), index=False)
 
     def test_testing_data(self, label=3, n_samples=10):
+        """
+        Plotting testing dataset:
+        Input:
+            Label: Label/Appliance V-I trajectory that want to samples
+            n_samples: Number of samples
+        """
         if self.data_augmented == "blur":
             file_path = os.path.join(self.test_folder, "test_data_binary.csv")
         else:
@@ -121,6 +135,16 @@ class DataCreator:
         plt.show()
 
     def create_train_set(self):
+        """
+        Creating test set and choose data augmentation method.
+            "binary": Binary image no data augmentation method
+            "blur": Black white image using blurring method
+            "random affine": Move the image randomly a small distance (5% of the size)along the x, y axis
+                         Apply slight zooming/shrinking onto the image
+            "random rotation": Perform slight rotation of the image
+            "elastic distortion": Mild elastic / grid distortion to simulate subtle trajectory/stroke variations
+        Each create_..._train_set() performing creating that set according to data augmentation method.
+        """
         if self.data_augmented == "binary":
             self.create_binary_train_set()
         elif self.data_augmented == "blur":
@@ -408,6 +432,9 @@ class DataCreator:
         return np.where(aug >= 128, 255, 0).astype(np.uint8)
 
     def test_training_data(self):
+        """
+        Plotting samples from the training data.
+        """
         if self.data_augmented == "binary":
             df = pd.read_csv(os.path.join(self.train_folder,"train_data_blur.csv"))
         elif self.data_augmented == "blue":

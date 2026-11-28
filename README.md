@@ -46,15 +46,6 @@ Step 5: Data augmentation
 
 3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements.
 
-
-# This project aim to do three objectives:
-
-1. Real-World NILM Dataset Collection: Collect a real-world NILM dataset using a low-cost measurement system with low sampling rates and limited measurement accuracy. The dataset aims to represent practical residential measurement conditions, including sensor noise, measurement errors, and interference from simultaneously operating appliances.
-
-2. Robust V–I Trajectory Extraction and Load Identification: Develop a V–I trajectory-based feature extraction algorithm and load identification model that can operate effectively with low-sampling-rate and noisy measurements, without requiring voltage and current samples at the same phase angle before and after an appliance event.
-
-3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements.
-
 # 2. Project structure
 ## Project Structure
 
