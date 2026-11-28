@@ -3,27 +3,39 @@ NILM Appliance Identification Using Minus V-I algorithm, V-I Images and CNN
 # This project implements an appliance identification system based on Non-Intrusive Load Monitoring (NILM).
 
 # There are over all 5 step in the whole system:
-Step 1: Measureing the raw data
+Step 1: Measuring the raw data
 In train_test_data/raw_data
     There are 26 data files.
-        Each data files contains electrical parameters from measuring from household appliances operating simultaneously.
+        Each data file contains electrical parameters measured from household appliances operating simultaneously.
         There are 4 electrical power measured with RMS (Root Mean Square) Current, RMS Voltage, Instantaneous Current, Instantaneous voltage.
-        There are 5 household appliance measured including fan, fridge, fruit juicer, hair drier, computer charger.
-    There are 5 files naming event_no. These files are used to make the test set where each devices is operating alone.
-    There are two info files naming data_info.csv for train file and test file.
+        There are 5 household appliances measured, including a fan, fridge, fruit juicer, hair dryer, and computer charger.
+    There are 5 files named event_no. These files are used to make the test set where each device is operating alone.
+    There are two info files named data_info.csv for the train file and the test file.
         These files are used to mark the beginning index of a segment.
-        Each segment are used to make and training and testing datapoints and make training and testing set.
+        Each segment is used to make training and testing data points and to create the training and testing sets.
+
 Step 2: Event Detection
-    Detecting irregular change in meassured power (event). The power are calculated by using RMS Current*RMS Voltage from the data file.
+    Detecting irregular changes in measured power (event). The power are calculated by using RMS Current*RMS Voltage from the data file.
+
 Step 3: Feature extraction
     From Event detection, detecting time index used for extracting segment of data before and after an event.
-    Then the segment are used for Rearranging, Mapping, Interpolation, Normalization data samples.
-    Then perform minus operation between two segments to get the IV image of the appliance the caused the event.
-    Finally Transform V-I trajectory into a V-I image.
+    Then the segments are used for preprocessing and interpolation, rearranging data points.
+    Then, perform a subtraction operation between two segments to get the IV image of the appliance that caused the event.
+
 Step 4: Input into machine Learning models
-    Used machine learning models with V-I image as input to predict with device the V-I image belong to.
+    Used machine learning models with the V-I image as input to predict which device the V-I image belongs to.
+
 Step 5: Data augmentation
-    From training data, Use various data augmentation technique to increase training data to better with testing data.
+    From the training data, use various data augmentation techniques to increase the training data to improve performance on the test data.
+
+
+# This project aims to achieve three objectives:
+
+1. Real-World NILM Dataset Collection: Collect a real-world NILM dataset using a low-cost measurement system with low sampling rates and limited measurement accuracy. The dataset aims to represent practical residential measurement conditions, including sensor noise, measurement errors, and interference from simultaneously operating appliances.
+
+2. Robust V–I Trajectory Extraction and Load Identification: Develop a V–I trajectory-based feature extraction algorithm and load identification model that can operate effectively with low-sampling-rate and noisy measurements, without requiring voltage and current samples at the same phase angle before and after an appliance event.
+
+3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements.
 
 
 # This project aim to do three objectives:
@@ -34,7 +46,7 @@ Step 5: Data augmentation
 
 3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements.
 
-# Project structure
+# 2. Project structure
 Project/
 │
 ├── data/ (Containing general raw data)
@@ -49,22 +61,22 @@ Project/
 ├── models/ (Models file for testing data)
 │
 ├── src/
-│   ├── data_creator.py (Code for creating training, perform augmentation on training data and testing dataset)
+#   ├── data_creator.py Preprocessing dataset (Create training, testing dataset, perform augmentation on training data)
 │   ├── Map_IV2.ipynb (Code to check result of MAP_IV module)
 │   ├── Test_Full_system.ipynb (Check the result of full system)
 │   └── Train_test_file_create.ipynb (Create training, augmented traning file and testing file)
 │
-├── utils/
+# ─ utils/ (V–I Trajectory Extraction algorithm)
 │   ├── Event Detection/ (Event Detection module)
 │   │   ├─── EventDetection.py
 │   │   ├─── EventDetectionMLZL.py
 │   │   └─── EventDetectionWAMMA.py
 #   ├── CNN_model.py (Neural Network Implementation)
-│   ├── Full_system.py (Combine all modules: Event Detection, Map_IV, Minus algorithm, image conversion)
+#   ├── Full_system.py (Combine all modules: Event Detection, Map_IV, Minus algorithm, image conversion) Experimental Workflow 
 │   ├── IV_equation.py (V-I minus algorithm module)
 │   ├── iv_image.py (V-I image conversion module)
 │   └── Map_IV.py (Preprocessing module)
 │
-├── Requirement.txt (Requirement to run the code)
-└── README.md (Read me file)
+# ── Requirement.txt (Requirement to run the code)
+# ── README.md (Read me file, instructions)
 
