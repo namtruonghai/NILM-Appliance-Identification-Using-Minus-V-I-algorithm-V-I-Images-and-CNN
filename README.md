@@ -52,35 +52,30 @@ Step 5: Data augmentation
 3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements.
 
 # 2. Project structure
+## Project Structure
 Project/
 │
-├── data/ (Containing general raw data)
-│   └── raw data (raw testing, training data and data info files)
-│   └── train (Training data after preprocessing)
-│   └── test (Testing data after preprocessing)
-│
-├── models_code/ (Traning script)
-│   ├── CNN_train.ipynb (Training code)
-│   └── CNN_test.ipynb (Testing script, Validation script)
-│
-├── models/ (Models file for testing data)
+├── models/                         (Models file for testing data)
 │
 ├── src/
-│   ├── data_creator.py Preprocessing dataset (Create training, testing dataset, perform augmentation on training data)
-│   ├── Map_IV2.ipynb (Code to check result of MAP_IV module)
-│   ├── Test_Full_system.ipynb (Check the result of full system)
+│   ├── data_creator.py             Preprocessing dataset (Create training, testing dataset, perform augmentation on training data)
+│   ├── Map_IV2.ipynb               (Code to check result of MAP_IV module)
+│   ├── Test_Full_system.ipynb      (Check the result of full system)
 │   └── Train_test_file_create.ipynb (Create training, augmented traning file and testing file)
 │
-├── utils/ (V–I Trajectory Extraction algorithm)
-│   ├── Event Detection/ (Event Detection module)
-│   │   ├─── EventDetection.py
-│   │   ├─── EventDetectionMLZL.py
-│   │   └─── EventDetectionWAMMA.py
-│   ├── CNN_model.py (Neural Network Implementation)
-│   ├── Full_system.py (Combine all modules: Event Detection, Map_IV, Minus algorithm, image conversion) Experimental Workflow 
-│   ├── IV_equation.py (V-I minus algorithm module)
-│   ├── iv_image.py (V-I image conversion module)
-│   └── Map_IV.py (Preprocessing module)
+├── utils/                          (V–I Trajectory Extraction algorithm)
+│   │
+│   ├── Event Detection/             (Event Detection module)
+│   │   ├── EventDetection.py
+│   │   ├── EventDetectionMLZL.py
+│   │   └── EventDetectionWAMMA.py
+│   │
+│   ├── CNN_model.py                (Neural Network Implementation)
+│   ├── Full_system.py              (Combine all modules: Event Detection, Map_IV, Minus algorithm, image conversion) Experimental Workflow
+│   ├── IV_equation.py              (V-I minus algorithm module)
+│   ├── iv_image.py                 (V-I image conversion module)
+│   └── Map_IV.py                   (Preprocessing module)
 │
-├── Requirement.txt (Requirement to run the code)
-└── README.md (Read me file, instructions)
+├── Requirement.txt                 (Requirement to run the code)
+└── README.md                       (Read me file, instructions)
+```
