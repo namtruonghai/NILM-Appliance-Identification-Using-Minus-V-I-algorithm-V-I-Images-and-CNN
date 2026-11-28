@@ -1,8 +1,16 @@
+<<<<<<< HEAD
 NILM Appliance Identification Using Minus V-I algorithm, V-I Images and CNN
 # 1. Project Overview
 # This project implements an appliance identification system based on Non-Intrusive Load Monitoring (NILM).
 
 # There are over all 5 step in the whole system:
+=======
+NILM Appliance Identification Using Minus V-I Algorithm, V-I Images, and CNN
+# 1. Project Overview
+# This project implements an appliance identification system based on Non-Intrusive Load Monitoring (NILM).
+
+# There are overall 5 steps in the whole system:
+>>>>>>> 83a7b172e43a0e2820156c69f571dc3321435a82
 Step 1: Measuring the raw data
 In train_test_data/raw_data
     There are 26 data files.
@@ -13,18 +21,28 @@ In train_test_data/raw_data
     There are two info files named data_info.csv for the train file and the test file.
         These files are used to mark the beginning index of a segment.
         Each segment is used to make training and testing data points and to create the training and testing sets.
+<<<<<<< HEAD
 
 Step 2: Event Detection
     Detecting irregular changes in measured power (event). The power are calculated by using RMS Current*RMS Voltage from the data file.
 
+=======
+Step 2: Event Detection
+    Detecting irregular changes in measured power (event). The power are calculated by using RMS Current*RMS Voltage from the data file.
+>>>>>>> 83a7b172e43a0e2820156c69f571dc3321435a82
 Step 3: Feature extraction
     From Event detection, detecting time index used for extracting segment of data before and after an event.
     Then the segments are used for preprocessing and interpolation, rearranging data points.
     Then, perform a subtraction operation between two segments to get the IV image of the appliance that caused the event.
+<<<<<<< HEAD
 
 Step 4: Input into machine Learning models
     Used machine learning models with the V-I image as input to predict which device the V-I image belongs to.
 
+=======
+Step 4: Input into machine Learning models
+    Used machine learning models with the V-I image as input to predict which device the V-I image belongs to.
+>>>>>>> 83a7b172e43a0e2820156c69f571dc3321435a82
 Step 5: Data augmentation
     From the training data, use various data augmentation techniques to increase the training data to improve performance on the test data.
 
@@ -37,6 +55,7 @@ Step 5: Data augmentation
 
 3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements.
 
+<<<<<<< HEAD
 
 # This project aim to do three objectives:
 
@@ -80,3 +99,21 @@ Project/
 # ── Requirement.txt (Requirement to run the code)
 # ── README.md (Read me file, instructions)
 
+=======
+# Project structure
+Project/
+│
+├── models/
+│   └── [Trained model checkpoints]
+│
+├── utils/
+│   ├── IV_equation.py
+│   └── CNN_model.py
+│
+├── dataset/
+│   └── [Dataset files]
+│
+├── main.py
+├── train.py
+└── README.md
+>>>>>>> 83a7b172e43a0e2820156c69f571dc3321435a82
