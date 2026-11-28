@@ -53,6 +53,8 @@ Step 5: Data augmentation
 
 # 2. Project structure
 ## Project Structure
+
+```text
 Project/
 │
 ├── models/                         (Models file for testing data)
