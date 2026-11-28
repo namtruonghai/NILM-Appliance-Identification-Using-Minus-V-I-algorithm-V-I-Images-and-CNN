@@ -3,7 +3,12 @@ NILM Appliance Identification Using Minus V-I algorithm, V-I Images and CNN
 # 1. Project Overview
 # This project implements an appliance identification system based on Non-Intrusive Load Monitoring (NILM).
 
-# There are over all 5 step in the whole system:
+## There are over all 5 step in the whole system:
+
+<p align="center">
+  <img src="image/pipeline.png" width="800">
+</p>
+
 ```text
 Step 1: Measuring the raw data
 In train_test_data/raw_data
@@ -16,12 +21,12 @@ In train_test_data/raw_data
         These files are used to mark the beginning index of a segment.
         Each segment is used to make training and testing data points and to create the training and testing sets.
 
-
 Step 2: Event Detection
-    Detecting irregular changes in measured power (event). The power are calculated by using RMS Current*RMS Voltage from the data file.
+    Detecting irregular changes in measured power (event). 
+    The power are calculated by using RMS Current*RMS Voltage from the data file.
 
 Step 3: Feature extraction
-    From Event detection, detecting time index used for extracting segment of data before and after an event.
+    From Event detection, detecting time index used for extracting segment from data before and after an event (change in power).
     Then the segments are used for preprocessing and interpolation, rearranging data points.
     Then, perform a subtraction operation between two segments to get the IV image of the appliance that caused the event.
 
