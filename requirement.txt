@@ -1,0 +1,15 @@
+Python [3.11]
+
+PyTorch
+sklearn
+seaborn
+
+NumPy
+Pandas
+Matplotlib
+scipy
+
+OpenCV
+
+pathlib
+joblib

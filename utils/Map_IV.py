@@ -7,8 +7,6 @@ from pathlib import Path
 sys.path.append("..")
 from utils.iv_image import I_V_image_binary, I_V_image_black_white
 from scipy.signal import savgol_filter
-import librosa
-import librosa.display
 
 PROJECT_ROOT = Path.cwd().parent  # src -> I_V_combining
 data_dir = "train_test_data/raw_data"
