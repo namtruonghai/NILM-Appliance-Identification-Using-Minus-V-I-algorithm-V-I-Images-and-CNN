@@ -1,0 +1,159 @@
+1. Combine data (Complete)
+Number 26 lost 3 files and 1 file got seperated so this is not usable. Event 129 is available but 128 is not available. But we can use Event 129 as data 26_2.csv
+2. Check data irregularity (Complete)
+
+3. Marking index for test data (Complete)
+
+4. Create data info (Complete)
+
+
+5. Create train file and test file (Complete)
+
+
+6. Check train file and test file for error (Complete)
+
+
+
+7. Make testing code (complete)
+
+
+
+8. Make 5 more training model (Complete)
+
+Model 0: No ConV layers, Flatten, ReLU, Linear
+Model 1: 1 ConV layers, ReLU, MaxPool, Flatten
+Model 2: 1 ConV layers, ReLU, MaxPool, Flatten, Linear, ReLU
+Model 3: 2 conv-batchnorm-maxpool-ReLU blocks
+Model 4: 2 conv-batchnorm-maxpool-ReLU blocks, add more Flatten Linear ReLU layers
+
+9. Create data augmentation method (Complete)
+
+Original data: Train data binary
+Blur data: train data blur
+Random Affine: train data random Affine
+Random Rotation: train data random Rotation
+Elastic distortion: train data elastic distortion
+
+10. Training and testing (Complete)
+
+
+
+11. Comparison between model size, accuracy, with or without data augmentation method.
+
+Original data result:
+
+--- Results of model number 0
+✅ Accuracy: 0.922758067391692
+✅ F1 Score: 0.9249264434852833
+--- Results of model number 1
+✅ Accuracy: 0.9572116241754324
+✅ F1 Score: 0.9614230323482136
+--- Results of model number 2
+✅ Accuracy: 0.9739258334819041
+✅ F1 Score: 0.9774565572111793
+--- Results of model number 3
+✅ Accuracy: 0.9954983062934569
+✅ F1 Score: 0.9953878403985641
+--- Results of model number 4
+✅ Accuracy: 0.9725441255125691
+✅ F1 Score: 0.9723826296535943
+
+Blur data result:
+
+--- Results of model number 0
+✅ Accuracy: 0.8770725619540025
+✅ F1 Score: 0.8820672442422547
+--- Results of model number 1
+✅ Accuracy: 0.8261276519878766
+✅ F1 Score: 0.8162223802442596
+--- Results of model number 2
+✅ Accuracy: 0.9667498662863255
+✅ F1 Score: 0.9692516296298679
+--- Results of model number 3
+✅ Accuracy: 0.9780709573899091
+✅ F1 Score: 0.979095541638163
+--- Results of model number 4
+✅ Accuracy: 0.9449991085755036
+✅ F1 Score: 0.9487759861883545
+
+Random Affine data result:
+
+--- Results of model number 0
+✅ Accuracy: 0.9619361740060617
+✅ F1 Score: 0.9635080547241035
+--- Results of model number 1
+✅ Accuracy: 0.9954537350686397
+✅ F1 Score: 0.9959111500885163
+--- Results of model number 2
+✅ Accuracy: 0.9893029060438581
+✅ F1 Score: 0.9892935205775402
+--- Results of model number 3
+✅ Accuracy: 0.9962560171153503
+✅ F1 Score: 0.996083521989777
+--- Results of model number 4
+✅ Accuracy: 0.9967017293635229
+✅ F1 Score: 0.9966187387921188
+
+Random rotation data result:
+
+random rotation
+--- Results of model number 0
+✅ Accuracy: 0.9202620788019255
+✅ F1 Score: 0.9249459025393948
+--- Results of model number 1
+✅ Accuracy: 0.977714387591371
+✅ F1 Score: 0.9767439047808028
+--- Results of model number 2
+✅ Accuracy: 0.9534230700659654
+✅ F1 Score: 0.9564416447266131
+--- Results of model number 3
+✅ Accuracy: 0.9952754501693707
+✅ F1 Score: 0.9951312955500798
+--- Results of model number 4
+✅ Accuracy: 0.9942503119985737
+✅ F1 Score: 0.9941472334141188
+
+Elastic distortion data result:
+
+elastic distortion
+--- Results of model number 0
+✅ Accuracy: 0.9513282224995543
+✅ F1 Score: 0.954267172402913
+--- Results of model number 1
+✅ Accuracy: 0.9899269031912997
+✅ F1 Score: 0.9903691587176924
+--- Results of model number 2
+✅ Accuracy: 0.943840256730255
+✅ F1 Score: 0.9447511032423035
+--- Results of model number 3
+✅ Accuracy: 0.9937154573007666
+✅ F1 Score: 0.9938773200312285
+--- Results of model number 4
+✅ Accuracy: 0.9954537350686397
+✅ F1 Score: 0.9956849462404044
+
+Model size: 
+
+Model 0: {'Total Parameters': 17525, 'Trainable Parameters': 17525, 'Model Size (MB)': 0.06685256958007812}
+Model 1: {'Total Parameters': 10325, 'Trainable Parameters': 10325, 'Model Size (MB)': 0.039386749267578125}
+Model 2: {'Total Parameters': 65813, 'Trainable Parameters': 65813, 'Model Size (MB)': 0.2510566711425781}
+Model 3: {'Total Parameters': 136357, 'Trainable Parameters': 136357, 'Model Size (MB)': 0.5201606750488281}
+Model 4: {'Total Parameters': 562981, 'Trainable Parameters': 562981, 'Model Size (MB)': 2.147602081298828}
+
+Commenting the result i found
+
+Random affine get the highest result without using convolution layers with model 0
+Bluring the image get the lowest result so without convolution model
+
+
+12. Organizing and commenting the code
+
+
+
+13. Make fake sensor
+
+14. Make training testing video
+
+15. Fix written paper so that it match project
+
+16. Make presentation

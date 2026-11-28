@@ -1,0 +1,120 @@
+﻿Data_file,Event_id,Event_time,Event_appliance,Event_label
+data_1,Event_1,67000,Fan,0
+data_1,Event_2,190000,Hair drier,3
+data_1,Event_3,322000,Fridge,1
+data_1,Event_4,451000,Hair drier,3
+data_1,Event_5,585000,Computer charger,4
+data_2,Event_6,62000,Computer charger,4
+data_2,Event_7,193000,Fan,0
+data_2,Event_8,329000,Fruit juicer,2
+data_2,Event_9,466000,Fridge,1
+data_2,Event_10,595000,Hair drier,3
+data_3,Event_11,65000,Computer charger,4
+data_3,Event_12,203000,Fridge,1
+data_3,Event_13,340000,Hair drier,3
+data_3,Event_14,468000,Fan,0
+data_3,Event_15,590000,Computer charger,4
+data_4,Event_16,62000,Fruit juicer,2
+data_4,Event_17,184000,Hair drier,3
+data_4,Event_18,310000,Fan,0
+data_4,Event_19,442000,Fruit juicer,2
+data_4,Event_20,567000,Fridge,1
+data_6,Event_21,64000,Fridge,1
+data_6,Event_22,190000,Fruit juicer,2
+data_6,Event_23,322000,Fan,0
+data_6,Event_24,437000,Computer charger,4
+data_6,Event_25,563000,Hair drier,3
+data_7,Event_26,65000,Fruit juicer,2
+data_7,Event_27,190000,Fan,0
+data_7,Event_28,317000,Fridge,1
+data_7,Event_29,465000,Fruit juicer,2
+data_7,Event_30,584000,Computer charger,4
+data_8,Event_31,58000,Fan,0
+data_8,Event_32,182000,Hair drier,3
+data_8,Event_33,295000,Computer charger,4
+data_8,Event_34,423000,Fan,0
+data_9,Event_35,62000,Fruit juicer,2
+data_9,Event_36,182000,Fridge,1
+data_9,Event_37,320000,Hair drier,3
+data_9,Event_38,439000,Computer charger,4
+data_9,Event_39,560000,Computer charger,4
+data_10,Event_40,60000,Fan,0
+data_10,Event_41,173000,Hair drier,3
+data_10,Event_42,304000,Fridge,1
+data_10,Event_43,433000,Computer charger,4
+data_10,Event_44,563000,Fan,0
+data_11,Event_45,64000,Fruit juicer,2
+data_11,Event_46,180000,Hair drier,3
+data_11,Event_47,291000,Fan,0
+data_11,Event_48,388000,Hair drier,3
+data_11,Event_49,506000,Computer charger,4
+data_12,Event_50,65000,Fridge,1
+data_12,Event_51,195000,Fan,0
+data_12,Event_52,317000,Fruit juicer,2
+data_12,Event_53,437000,Computer charger,4
+data_12,Event_54,559000,Fan,0
+data_13,Event_55,60000,Fruit juicer,2
+data_13,Event_56,184000,Hair drier,3
+data_13,Event_57,275000,Computer charger,4
+data_13,Event_58,398000,Fridge,1
+data_13,Event_59,525000,Fan,0
+data_15,Event_60,64000,Fan,0
+data_15,Event_61,194000,Fruit juicer,2
+data_15,Event_62,318000,Hair drier,3
+data_15,Event_63,451000,Computer charger,4
+data_15,Event_64,572000,Fan,0
+data_16,Event_65,63000,Computer charger,4
+data_16,Event_66,187000,Fridge,1
+data_16,Event_67,319000,Fan,0
+data_16,Event_68,454000,Fruit juicer,2
+data_16,Event_69,580000,Hair drier,3
+data_17,Event_70,65000,Fridge,1
+data_17,Event_71,192000,Hair drier,3
+data_17,Event_72,322000,Fan,0
+data_17,Event_73,452000,Computer charger,4
+data_17,Event_74,570000,Hair drier,3
+data_20,Event_75,43000,Computer charger,4
+data_20,Event_76,100000,Hair drier,3
+data_20,Event_77,225000,Fan,0
+data_20,Event_78,348000,Computer charger,4
+data_20,Event_79,468000,Fan,0
+data_21,Event_80,64000,Fridge,1
+data_21,Event_81,193000,Fan,0
+data_21,Event_82,315000,Computer charger,4
+data_21,Event_83,432000,Hair drier,3
+data_21,Event_84,559000,Fan,0
+data_22,Event_85,63000,Fan,0
+data_22,Event_86,182000,Hair drier,3
+data_22,Event_87,300000,Fruit juicer,2
+data_22,Event_88,422000,Computer charger,4
+data_22,Event_89,548000,Fruit juicer,2
+data_23,Event_90,63000,Fruit juicer,2
+data_23,Event_91,181000,Computer charger,4
+data_23,Event_92,303000,Computer charger,4
+data_23,Event_93,420000,Fan,0
+data_23,Event_94,541000,Fruit juicer,2
+data_24,Event_95,58000,Hair drier,3
+data_24,Event_96,180000,Fan,0
+data_24,Event_97,300000,Computer charger,4
+data_24,Event_98,418000,Hair drier,3
+data_24,Event_99,536000,Fan,0
+data_25,Event_100,62000,Computer charger,4
+data_25,Event_101,182000,Fridge,1
+data_25,Event_102,302000,Fruit juicer,2
+data_25,Event_103,424000,Computer charger,4
+data_26,Event_104,59000,Fridge,1
+data_26,Event_105,145000,Hair drier,3
+data_27,Event_106,25000,Fridge,1
+data_29,Event_107,59000,Hair drier,3
+data_29,Event_108,176000,Fruit juicer,2
+data_29,Event_109,298000,Fridge,1
+data_29,Event_110,418000,Hair drier,3
+data_11,Event_111,155000,Unknown,-1
+data_11,Event_112,250000,Unknown,-1
+data_13,Event_113,144000,Unknown,-1
+data_13,Event_114,215000,Unknown,-1
+data_20,Event_115,483000,Unknown,-1
+data_24,Event_116,615000,Unknown,-1
+data_26,Event_117,42000,Unknown,-1
+data_26,Event_118,120000,Unknown,-1
+data_26,Event_119,197000,Unknown,-1

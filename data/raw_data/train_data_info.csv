@@ -1,0 +1,256 @@
+file,start,Appliance,Event_label
+computer-charger_event_no.csv,0,Computer charger,4
+computer-charger_event_no.csv,1000,Computer charger,4
+computer-charger_event_no.csv,2000,Computer charger,4
+computer-charger_event_no.csv,3000,Computer charger,4
+computer-charger_event_no.csv,4000,Computer charger,4
+computer-charger_event_no.csv,5000,Computer charger,4
+computer-charger_event_no.csv,6000,Computer charger,4
+computer-charger_event_no.csv,7000,Computer charger,4
+computer-charger_event_no.csv,8000,Computer charger,4
+computer-charger_event_no.csv,9000,Computer charger,4
+computer-charger_event_no.csv,10000,Computer charger,4
+computer-charger_event_no.csv,11000,Computer charger,4
+computer-charger_event_no.csv,12000,Computer charger,4
+computer-charger_event_no.csv,13000,Computer charger,4
+computer-charger_event_no.csv,14000,Computer charger,4
+computer-charger_event_no.csv,15000,Computer charger,4
+computer-charger_event_no.csv,16000,Computer charger,4
+computer-charger_event_no.csv,17000,Computer charger,4
+computer-charger_event_no.csv,18000,Computer charger,4
+computer-charger_event_no.csv,19000,Computer charger,4
+computer-charger_event_no.csv,20000,Computer charger,4
+computer-charger_event_no.csv,21000,Computer charger,4
+computer-charger_event_no.csv,22000,Computer charger,4
+computer-charger_event_no.csv,23000,Computer charger,4
+computer-charger_event_no.csv,24000,Computer charger,4
+computer-charger_event_no.csv,25000,Computer charger,4
+computer-charger_event_no.csv,26000,Computer charger,4
+computer-charger_event_no.csv,27000,Computer charger,4
+computer-charger_event_no.csv,28000,Computer charger,4
+computer-charger_event_no.csv,29000,Computer charger,4
+computer-charger_event_no.csv,30000,Computer charger,4
+computer-charger_event_no.csv,31000,Computer charger,4
+computer-charger_event_no.csv,32000,Computer charger,4
+computer-charger_event_no.csv,33000,Computer charger,4
+computer-charger_event_no.csv,34000,Computer charger,4
+computer-charger_event_no.csv,35000,Computer charger,4
+computer-charger_event_no.csv,36000,Computer charger,4
+computer-charger_event_no.csv,37000,Computer charger,4
+computer-charger_event_no.csv,38000,Computer charger,4
+computer-charger_event_no.csv,39000,Computer charger,4
+computer-charger_event_no.csv,40000,Computer charger,4
+computer-charger_event_no.csv,41000,Computer charger,4
+computer-charger_event_no.csv,42000,Computer charger,4
+computer-charger_event_no.csv,43000,Computer charger,4
+computer-charger_event_no.csv,44000,Computer charger,4
+computer-charger_event_no.csv,45000,Computer charger,4
+computer-charger_event_no.csv,46000,Computer charger,4
+computer-charger_event_no.csv,47000,Computer charger,4
+computer-charger_event_no.csv,48000,Computer charger,4
+computer-charger_event_no.csv,49000,Computer charger,4
+computer-charger_event_no.csv,50000,Computer charger,4
+fan_event_no.csv,0,Fan,0
+fan_event_no.csv,1000,Fan,0
+fan_event_no.csv,2000,Fan,0
+fan_event_no.csv,3000,Fan,0
+fan_event_no.csv,4000,Fan,0
+fan_event_no.csv,5000,Fan,0
+fan_event_no.csv,6000,Fan,0
+fan_event_no.csv,7000,Fan,0
+fan_event_no.csv,8000,Fan,0
+fan_event_no.csv,9000,Fan,0
+fan_event_no.csv,10000,Fan,0
+fan_event_no.csv,11000,Fan,0
+fan_event_no.csv,12000,Fan,0
+fan_event_no.csv,13000,Fan,0
+fan_event_no.csv,14000,Fan,0
+fan_event_no.csv,15000,Fan,0
+fan_event_no.csv,16000,Fan,0
+fan_event_no.csv,17000,Fan,0
+fan_event_no.csv,18000,Fan,0
+fan_event_no.csv,19000,Fan,0
+fan_event_no.csv,20000,Fan,0
+fan_event_no.csv,21000,Fan,0
+fan_event_no.csv,22000,Fan,0
+fan_event_no.csv,23000,Fan,0
+fan_event_no.csv,24000,Fan,0
+fan_event_no.csv,25000,Fan,0
+fan_event_no.csv,26000,Fan,0
+fan_event_no.csv,27000,Fan,0
+fan_event_no.csv,28000,Fan,0
+fan_event_no.csv,29000,Fan,0
+fan_event_no.csv,30000,Fan,0
+fan_event_no.csv,31000,Fan,0
+fan_event_no.csv,32000,Fan,0
+fan_event_no.csv,33000,Fan,0
+fan_event_no.csv,34000,Fan,0
+fan_event_no.csv,35000,Fan,0
+fan_event_no.csv,36000,Fan,0
+fan_event_no.csv,37000,Fan,0
+fan_event_no.csv,38000,Fan,0
+fan_event_no.csv,39000,Fan,0
+fan_event_no.csv,40000,Fan,0
+fan_event_no.csv,41000,Fan,0
+fan_event_no.csv,42000,Fan,0
+fan_event_no.csv,43000,Fan,0
+fan_event_no.csv,44000,Fan,0
+fan_event_no.csv,45000,Fan,0
+fan_event_no.csv,46000,Fan,0
+fan_event_no.csv,47000,Fan,0
+fan_event_no.csv,48000,Fan,0
+fan_event_no.csv,49000,Fan,0
+fan_event_no.csv,50000,Fan,0
+fridge_event_no.csv,0,Fridge,1
+fridge_event_no.csv,1000,Fridge,1
+fridge_event_no.csv,2000,Fridge,1
+fridge_event_no.csv,3000,Fridge,1
+fridge_event_no.csv,4000,Fridge,1
+fridge_event_no.csv,5000,Fridge,1
+fridge_event_no.csv,6000,Fridge,1
+fridge_event_no.csv,7000,Fridge,1
+fridge_event_no.csv,8000,Fridge,1
+fridge_event_no.csv,9000,Fridge,1
+fridge_event_no.csv,10000,Fridge,1
+fridge_event_no.csv,11000,Fridge,1
+fridge_event_no.csv,12000,Fridge,1
+fridge_event_no.csv,13000,Fridge,1
+fridge_event_no.csv,14000,Fridge,1
+fridge_event_no.csv,15000,Fridge,1
+fridge_event_no.csv,16000,Fridge,1
+fridge_event_no.csv,17000,Fridge,1
+fridge_event_no.csv,18000,Fridge,1
+fridge_event_no.csv,19000,Fridge,1
+fridge_event_no.csv,20000,Fridge,1
+fridge_event_no.csv,21000,Fridge,1
+fridge_event_no.csv,22000,Fridge,1
+fridge_event_no.csv,23000,Fridge,1
+fridge_event_no.csv,24000,Fridge,1
+fridge_event_no.csv,25000,Fridge,1
+fridge_event_no.csv,26000,Fridge,1
+fridge_event_no.csv,27000,Fridge,1
+fridge_event_no.csv,28000,Fridge,1
+fridge_event_no.csv,29000,Fridge,1
+fridge_event_no.csv,30000,Fridge,1
+fridge_event_no.csv,31000,Fridge,1
+fridge_event_no.csv,32000,Fridge,1
+fridge_event_no.csv,33000,Fridge,1
+fridge_event_no.csv,34000,Fridge,1
+fridge_event_no.csv,35000,Fridge,1
+fridge_event_no.csv,36000,Fridge,1
+fridge_event_no.csv,37000,Fridge,1
+fridge_event_no.csv,38000,Fridge,1
+fridge_event_no.csv,39000,Fridge,1
+fridge_event_no.csv,40000,Fridge,1
+fridge_event_no.csv,41000,Fridge,1
+fridge_event_no.csv,42000,Fridge,1
+fridge_event_no.csv,43000,Fridge,1
+fridge_event_no.csv,44000,Fridge,1
+fridge_event_no.csv,45000,Fridge,1
+fridge_event_no.csv,46000,Fridge,1
+fridge_event_no.csv,47000,Fridge,1
+fridge_event_no.csv,48000,Fridge,1
+fridge_event_no.csv,49000,Fridge,1
+fridge_event_no.csv,50000,Fridge,1
+fruit-juicer_event_no.csv,0,Fruit juicer,2
+fruit-juicer_event_no.csv,1000,Fruit juicer,2
+fruit-juicer_event_no.csv,2000,Fruit juicer,2
+fruit-juicer_event_no.csv,3000,Fruit juicer,2
+fruit-juicer_event_no.csv,4000,Fruit juicer,2
+fruit-juicer_event_no.csv,5000,Fruit juicer,2
+fruit-juicer_event_no.csv,6000,Fruit juicer,2
+fruit-juicer_event_no.csv,7000,Fruit juicer,2
+fruit-juicer_event_no.csv,8000,Fruit juicer,2
+fruit-juicer_event_no.csv,9000,Fruit juicer,2
+fruit-juicer_event_no.csv,10000,Fruit juicer,2
+fruit-juicer_event_no.csv,11000,Fruit juicer,2
+fruit-juicer_event_no.csv,12000,Fruit juicer,2
+fruit-juicer_event_no.csv,13000,Fruit juicer,2
+fruit-juicer_event_no.csv,14000,Fruit juicer,2
+fruit-juicer_event_no.csv,15000,Fruit juicer,2
+fruit-juicer_event_no.csv,16000,Fruit juicer,2
+fruit-juicer_event_no.csv,17000,Fruit juicer,2
+fruit-juicer_event_no.csv,18000,Fruit juicer,2
+fruit-juicer_event_no.csv,19000,Fruit juicer,2
+fruit-juicer_event_no.csv,20000,Fruit juicer,2
+fruit-juicer_event_no.csv,21000,Fruit juicer,2
+fruit-juicer_event_no.csv,22000,Fruit juicer,2
+fruit-juicer_event_no.csv,23000,Fruit juicer,2
+fruit-juicer_event_no.csv,24000,Fruit juicer,2
+fruit-juicer_event_no.csv,25000,Fruit juicer,2
+fruit-juicer_event_no.csv,26000,Fruit juicer,2
+fruit-juicer_event_no.csv,27000,Fruit juicer,2
+fruit-juicer_event_no.csv,28000,Fruit juicer,2
+fruit-juicer_event_no.csv,29000,Fruit juicer,2
+fruit-juicer_event_no.csv,30000,Fruit juicer,2
+fruit-juicer_event_no.csv,31000,Fruit juicer,2
+fruit-juicer_event_no.csv,32000,Fruit juicer,2
+fruit-juicer_event_no.csv,33000,Fruit juicer,2
+fruit-juicer_event_no.csv,34000,Fruit juicer,2
+fruit-juicer_event_no.csv,35000,Fruit juicer,2
+fruit-juicer_event_no.csv,36000,Fruit juicer,2
+fruit-juicer_event_no.csv,37000,Fruit juicer,2
+fruit-juicer_event_no.csv,38000,Fruit juicer,2
+fruit-juicer_event_no.csv,39000,Fruit juicer,2
+fruit-juicer_event_no.csv,40000,Fruit juicer,2
+fruit-juicer_event_no.csv,41000,Fruit juicer,2
+fruit-juicer_event_no.csv,42000,Fruit juicer,2
+fruit-juicer_event_no.csv,43000,Fruit juicer,2
+fruit-juicer_event_no.csv,44000,Fruit juicer,2
+fruit-juicer_event_no.csv,45000,Fruit juicer,2
+fruit-juicer_event_no.csv,46000,Fruit juicer,2
+fruit-juicer_event_no.csv,47000,Fruit juicer,2
+fruit-juicer_event_no.csv,48000,Fruit juicer,2
+fruit-juicer_event_no.csv,49000,Fruit juicer,2
+fruit-juicer_event_no.csv,50000,Fruit juicer,2
+hair-drier_event_no.csv,0,Hair drier,3
+hair-drier_event_no.csv,1000,Hair drier,3
+hair-drier_event_no.csv,2000,Hair drier,3
+hair-drier_event_no.csv,3000,Hair drier,3
+hair-drier_event_no.csv,4000,Hair drier,3
+hair-drier_event_no.csv,5000,Hair drier,3
+hair-drier_event_no.csv,6000,Hair drier,3
+hair-drier_event_no.csv,7000,Hair drier,3
+hair-drier_event_no.csv,8000,Hair drier,3
+hair-drier_event_no.csv,9000,Hair drier,3
+hair-drier_event_no.csv,10000,Hair drier,3
+hair-drier_event_no.csv,11000,Hair drier,3
+hair-drier_event_no.csv,12000,Hair drier,3
+hair-drier_event_no.csv,13000,Hair drier,3
+hair-drier_event_no.csv,14000,Hair drier,3
+hair-drier_event_no.csv,15000,Hair drier,3
+hair-drier_event_no.csv,16000,Hair drier,3
+hair-drier_event_no.csv,17000,Hair drier,3
+hair-drier_event_no.csv,18000,Hair drier,3
+hair-drier_event_no.csv,19000,Hair drier,3
+hair-drier_event_no.csv,20000,Hair drier,3
+hair-drier_event_no.csv,21000,Hair drier,3
+hair-drier_event_no.csv,22000,Hair drier,3
+hair-drier_event_no.csv,23000,Hair drier,3
+hair-drier_event_no.csv,24000,Hair drier,3
+hair-drier_event_no.csv,25000,Hair drier,3
+hair-drier_event_no.csv,26000,Hair drier,3
+hair-drier_event_no.csv,27000,Hair drier,3
+hair-drier_event_no.csv,28000,Hair drier,3
+hair-drier_event_no.csv,29000,Hair drier,3
+hair-drier_event_no.csv,30000,Hair drier,3
+hair-drier_event_no.csv,31000,Hair drier,3
+hair-drier_event_no.csv,32000,Hair drier,3
+hair-drier_event_no.csv,33000,Hair drier,3
+hair-drier_event_no.csv,34000,Hair drier,3
+hair-drier_event_no.csv,35000,Hair drier,3
+hair-drier_event_no.csv,36000,Hair drier,3
+hair-drier_event_no.csv,37000,Hair drier,3
+hair-drier_event_no.csv,38000,Hair drier,3
+hair-drier_event_no.csv,39000,Hair drier,3
+hair-drier_event_no.csv,40000,Hair drier,3
+hair-drier_event_no.csv,41000,Hair drier,3
+hair-drier_event_no.csv,42000,Hair drier,3
+hair-drier_event_no.csv,43000,Hair drier,3
+hair-drier_event_no.csv,44000,Hair drier,3
+hair-drier_event_no.csv,45000,Hair drier,3
+hair-drier_event_no.csv,46000,Hair drier,3
+hair-drier_event_no.csv,47000,Hair drier,3
+hair-drier_event_no.csv,48000,Hair drier,3
+hair-drier_event_no.csv,49000,Hair drier,3
+hair-drier_event_no.csv,50000,Hair drier,3
