@@ -85,10 +85,17 @@ Project/
 ```
 # 3. Running instructions
 ```text
-1. Real-World NILM Dataset Collection: data/raw_data  
-2. Robust V–I Trajectory Extraction and Load Identification: src/Test_Full_system.ipynb
-3. V–I Trajectory Data Augmentation: src/data_creator.py (source code), Train_test_file_create.ipynb (Implementation, plot)
-4. Training, Testing models: model_code/CNN_train.ipynb (Training script), model_code/CNN_test.ipynb (Testing script, Evaluation), utils/CNN_models.py (Model architecture)
+1. Real-World NILM Dataset Collection: 
+    data/raw_data                       (Measured raw data) 
+2. Robust V–I Trajectory Extraction and Load Identification: 
+    src/Test_Full_system.ipynb          (Running code)
+3. V–I Trajectory Data Augmentation: 
+    src/data_creator.py                 (source code)
+    Train_test_file_create.ipynb        (Running code)
+4. Training, Testing models: 
+    model_code/CNN_train.ipynb          (Training script)
+    model_code/CNN_test.ipynb           (Testing script, Evaluation)
+    utils/CNN_models.py                 (Model architecture)
 ```
 
 # 4. Model Architectures
