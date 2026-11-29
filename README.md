@@ -72,7 +72,6 @@ Project/
 │   └── Train_test_file_create.ipynb (Create training, augmented traning dataset and testing dataset)
 │
 ├── utils/                          (V–I Trajectory Extraction algorithm)
-│   │
 │   ├── Event Detection/            (Event Detection module)
 │   ├── CNN_model.py                (Neural Network Implementation)
 │   ├── Full_system.py              (Combine all modules: Event Detection, Map_IV, Minus algorithm, image conversion) Experimental Workflow
