@@ -45,7 +45,7 @@ Step 5: Data augmentation
 
 2. Robust V–I Trajectory Extraction and Load Identification: Develop a V–I trajectory-based feature extraction algorithm and load identification model that can operate effectively with low-sampling-rate and noisy measurements, without requiring voltage and current samples at the same phase angle before and after an appliance event.
 
-3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements.
+3. V–I Trajectory Data Augmentation: Develop and evaluate three data augmentation methods to transform clean V–I trajectories into realistic distorted representations caused by low sampling rates, measurement inaccuracies, and noise. These methods aim to improve the robustness and generalization performance of low-complexity CNN models when applied to unseen real-world measurements. There are total of three augmentation method apply on training dataset. There are 5 CNN architectures deployed with increase in number of parameters and complexity.
 
 # 2. Project structure
 ## Project Structure
@@ -54,9 +54,9 @@ Step 5: Data augmentation
 Project/
 │
 ├── data/
-│   ├── raw data                    (Raw data meassured from )
-│   ├── test                        (Processed testing data)
-│   └── train                       (Processed training data)
+│   ├── raw data                    (Raw data meassured from 5 household appliances)
+│   ├── test                        (Testing dataset)
+│   └── train                       (Training dataset)
 │
 ├── image/                          (image file for README.md)
 ├── model_code/
@@ -69,14 +69,11 @@ Project/
 │   ├── data_creator.py             Preprocessing dataset (Create training, testing dataset, perform augmentation on training dataset)
 │   ├── Map_IV2.ipynb               (Code to check result of MAP_IV module)
 │   ├── Test_Full_system.ipynb      (Check the result of full system)
-│   └── Train_test_file_create.ipynb (Create training, augmented traning file and testing file)
+│   └── Train_test_file_create.ipynb (Create training, augmented traning dataset and testing dataset)
 │
 ├── utils/                          (V–I Trajectory Extraction algorithm)
 │   │
-│   ├── Event Detection/             (Event Detection module)
-│   │   ├── EventDetection.py
-│   │   ├── EventDetectionMLZL.py
-│   │   └── EventDetectionWAMMA.py
+│   ├── Event Detection/            (Event Detection module)
 │   ├── CNN_model.py                (Neural Network Implementation)
 │   ├── Full_system.py              (Combine all modules: Event Detection, Map_IV, Minus algorithm, image conversion) Experimental Workflow
 │   ├── IV_equation.py              (V-I minus algorithm module)
@@ -86,5 +83,45 @@ Project/
 ├── Requirement.txt                 (Requirement to run the code)
 └── README.md                       (Read me file, instructions)
 ```
+# 3. Running instructions
+```text
+1. Real-World NILM Dataset Collection: data/raw_data  
+2. Robust V–I Trajectory Extraction and Load Identification: src/Test_Full_system.ipynb
+3. V–I Trajectory Data Augmentation: src/data_creator.py (source code), Train_test_file_create.ipynb (Implementation, plot)
+4. Training, Testing models: model_code/CNN_train.ipynb (Training script), model_code/CNN_test.ipynb (Testing script, Evaluation), utils/CNN_models.py (Model architecture)
+```
 
-# 3. 
+# 4. Model Architectures
+```text
+Five CNN architectures are developed and evaluated in this research.
+Model
+Description
+Model 0         Baseline model without convolutional layers
+Model 1         CNN with one convolutional layer
+Model 2         CNN with one convolutional layer and a fully connected feature layer
+Model 3         CNN with two convolutional layers
+Model 4         More complex CNN with two convolutional layers and additional fully connected layers
+The architectures are implemented in utils/CNN_model.py.
+```
+
+# 5. Data Augmentation
+```text
+Several data augmentation techniques are investigated to improve model generalization:
+Random Affine Transformation
+Random Rotation
+Elastic Distortion
+
+The augmented datasets are used to train and evaluate the CNN models.
+```
+
+# 6. Appliance measured
+```text
+The classification system supports the following appliance labels:
+Appliance   Label
+0           Fan
+1           Fridge
+2           Fruit Juicer
+3           Hair Dryer
+4           Computer Charger
+```
+
