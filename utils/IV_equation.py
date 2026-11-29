@@ -52,12 +52,23 @@ class MinusIV:
         delta_Power = np.abs(Power_minuend - Power_subtrahend)
         
         if self.plot:
-            matrix_minus = 255 - matrix_minus.reshape((2*self.N + 1, 2*self.N + 1))
-            plt.imshow(matrix_minus, cmap="gray", origin="lower")
-            plt.title(f'{start_file_minuend} - {start_file_subtrahend} {self.file} ')
+            In_minuend, Un_minuend, _ = self.mapiv.return_IV_mapped(start_file_minuend)
+            plt.scatter(Un_minuend, In_minuend, color='red', s = 12)
+            plt.title(f'V-I minuend trajectory')
+            plt.ylabel('Current (A)')
+            plt.xlabel('Voltage (V)')
             plt.show()
-
-            print(f"Delta Power của 2 đoạn là {delta_Power}")
+            In_subtrahend, Un_subtrahend, _ = self.mapiv.return_IV_mapped(start_file_subtrahend)
+            plt.scatter(Un_subtrahend, In_subtrahend, color='red', s = 12)
+            plt.title(f'V-I subtrahend trajectory')
+            plt.ylabel('Current (A)')
+            plt.xlabel('Voltage (V)')
+            plt.show()
+            plt.scatter(Un_minus, In_minus, color='red', s = 12)
+            plt.title(f'Result V-I trajectory of the algorithm')
+            plt.ylabel('Current (A)')
+            plt.xlabel('Voltage (V)')
+            plt.show()
 
         return matrix_minus.flatten(), delta_Power
     

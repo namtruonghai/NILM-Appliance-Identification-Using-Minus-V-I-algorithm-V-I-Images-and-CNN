@@ -10,28 +10,30 @@ NILM Appliance Identification Using Minus V-I algorithm, V-I Images and CNN
 
 ```text
 Step 1: Measuring the raw data
-In train_test_data/raw_data
-    There are 26 data files.
-        Each data file contains electrical parameters measured from household appliances operating simultaneously.
-        There are 4 electrical power measured with RMS (Root Mean Square) Current, RMS Voltage, Instantaneous Current, Instantaneous voltage.
-        There are 5 household appliances measured, including a fan, fridge, fruit juicer, hair dryer, and computer charger.
-    There are 5 files named event_no. These files are used to make the test set where each device is operating alone.
-    There are two info files named data_info.csv for the train file and the test file.
-        These files are used to mark the beginning index of a segment.
-        Each segment is used to make training and testing data points and to create the training and testing sets.
+    Raw data - Testing data
+        There are 26 data files.
+            Each data file contains electrical parameters measured from household appliances operating simultaneously.
+            There are 4 electrical power measured with RMS (Root Mean Square) Current, RMS Voltage, Instantaneous Current, Instantaneous voltage.
+            There are 5 household appliances measured, including a fan, fridge, fruit juicer, hair dryer, and computer charger.
+    Raw data - Training data
+        There are 5 files named event_no. These files are used to make the test set where each device is operating alone.
+    Info files
+        There are two info files named data_info.csv for the train file and the test file.
+            These files are used to mark the beginning index of a segment.
+            Each segment is used to make training and testing data points and to create the training and testing sets.
 
-Step 2: Event Detection
+Step 2: Event Detection module
     Detecting irregular changes in measured power (event). 
     The power are calculated by using RMS Current*RMS Voltage from the data file.
 
 Step 3: Feature extraction
-    From Event detection, detecting time index used for extracting segment from data before and after an event (change in power).
-    Then the segments are used for preprocessing and interpolation, rearranging data points.
-    Then, perform a subtraction operation between two segments to get the IV image of the appliance that caused the event.
+    From Event detection, detecting time index used for extracting segment from data before and after an event (abrupt change in power).
+    Then the segments are used for preprocessing including normalization, interpolation, rearranging data points.
+    Then, perform a subtraction operation between two segments to get the V-I trajectory of the appliance that caused the event.
+    Convert V-I trajectory into V-I image
 
 Step 4: Input into machine Learning models
     Used machine learning models with the V-I image as input to predict which device the V-I image belongs to.
-
 
 Step 5: Data augmentation
     From the training data, use various data augmentation techniques to increase the training data to improve performance on the test data.
@@ -51,10 +53,20 @@ Step 5: Data augmentation
 ```text
 Project/
 │
+├── data/
+│   ├── raw data                    (Raw data meassured from )
+│   ├── test                        (Processed testing data)
+│   └── train                       (Processed training data)
+│
+├── image/                          (image file for README.md)
+├── model_code/
+│   ├── CNN_train.ipynb             (Training script)
+│   └── CNN_test.ipynb              (Testing script, Valiidation script)
+│
 ├── models/                         (Models file for testing data)
 │
 ├── src/
-│   ├── data_creator.py             Preprocessing dataset (Create training, testing dataset, perform augmentation on training data)
+│   ├── data_creator.py             Preprocessing dataset (Create training, testing dataset, perform augmentation on training dataset)
 │   ├── Map_IV2.ipynb               (Code to check result of MAP_IV module)
 │   ├── Test_Full_system.ipynb      (Check the result of full system)
 │   └── Train_test_file_create.ipynb (Create training, augmented traning file and testing file)
@@ -65,7 +77,6 @@ Project/
 │   │   ├── EventDetection.py
 │   │   ├── EventDetectionMLZL.py
 │   │   └── EventDetectionWAMMA.py
-│   │
 │   ├── CNN_model.py                (Neural Network Implementation)
 │   ├── Full_system.py              (Combine all modules: Event Detection, Map_IV, Minus algorithm, image conversion) Experimental Workflow
 │   ├── IV_equation.py              (V-I minus algorithm module)

@@ -92,9 +92,9 @@ class DataCreator:
             n_samples: Number of samples
         """
         if self.data_augmented == "blur":
-            file_path = os.path.join(self.test_folder, "test_data_binary.csv")
-        else:
             file_path = os.path.join(self.test_folder, "test_data_blur.csv")
+        else:
+            file_path = os.path.join(self.test_folder, "test_data_binary.csv")
         test_df = pd.read_csv(file_path)
         test_dev = test_df[test_df["label"] == label]
         if len(test_dev) == 0:
@@ -158,6 +158,9 @@ class DataCreator:
 
 
     def create_binary_train_set(self):
+        """
+        Create binary image training dataset without data augmentation
+        """
         all_df = []
         COLS = ["file", "start", "Label"] + [f"P{i}" for i in range(33 * 33)]
         for device in device_list:
@@ -181,6 +184,9 @@ class DataCreator:
         return all_data_df
 
     def create_blur_train_set(self):
+        """
+        Create training dataset applying blur on each image
+        """
         all_df = []
         COLS = ["file", "start", "Label"] + [f"P{i}" for i in range(33 * 33)]
         for device in device_list:
@@ -204,6 +210,9 @@ class DataCreator:
         return all_data_df
 
     def create_random_affine_train_set(self, n_aug_per_sample: int = 1):
+        """
+        Training dataset with random affine data augmentation method
+        """
         all_df = []
         COLS = ["file", "start", "Label"] + [f"P{i}" for i in range(33 * 33)]
         for device in device_list:
@@ -236,8 +245,8 @@ class DataCreator:
                         max_angle: float = 6.0,
                         p_apply: float = 0.7) -> np.ndarray:
         """
-        matrix_2d: np.ndarray shape (33, 33), giá trị 0 hoặc 255
-        Trả về: np.ndarray shape (33, 33), giá trị 0 hoặc 255
+        matrix_2d: np.ndarray shape (33, 33)
+        Output: np.ndarray shape (33, 33)
         """
         img = np.asarray(matrix_2d, dtype=np.uint8).reshape(33, 33)
 
@@ -269,6 +278,9 @@ class DataCreator:
         return np.where(aug >= 128, 255, 0).astype(np.uint8)
     
     def create_random_rotation_train_set(self, n_aug_per_sample: int = 1):
+        """
+        Training dataset with random rotation data augmentation method.
+        """
         all_df = []
         COLS = ["file", "start", "Label"] + [f"P{i}" for i in range(33 * 33)]
         for device in device_list:
@@ -336,6 +348,9 @@ class DataCreator:
         return np.where(aug >= 128, 255, 0).astype(np.uint8)
 
     def create_elastic_distortion_train_set(self, n_aug_per_sample: int = 1):
+        """
+        Training dataset with elastic distortion data augmentation method.
+        """
         all_df = []
         COLS = ["file", "start", "Label"] + [f"P{i}" for i in range(33 * 33)]
         for device in device_list:

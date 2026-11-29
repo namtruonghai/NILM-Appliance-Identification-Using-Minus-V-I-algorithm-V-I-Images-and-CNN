@@ -15,16 +15,20 @@ model_dir = "models"
 
 class FullSystem:
     """
-    
+    Full system module
+    1. Event detection
+    2. Map_VI module
+    3. IV_equation module
+    4. iv_image conversion 
+    5. AI model deployment
+    6. Predict appliance causing the event with AI model
     """
     def __init__(self):
         self.model_dir = PROJECT_ROOT/model_dir
 
     def minus_and_predict(self, file, start_1, start_2):
         tru_iv = MinusIV(file = file)
-        self.matrix_minus, self.Power_mean = tru_iv.IV_minus_img(start_file_minuend = start_1, start_file_subtrahend = start_2)
-        if self.Power_mean < 15:
-            return np.array([7]), np.array([100.0])
+        self.matrix_minus, _ = tru_iv.IV_minus_img(start_file_minuend = start_1, start_file_subtrahend = start_2)
         self.matrix_minus = np.array(self.matrix_minus).reshape(-1, 1, 33, 33)
         X2_tensor = torch.tensor(self.matrix_minus, dtype=torch.float32)
         model = model = CNN_General(num_classes=5, model_number=4)
@@ -39,20 +43,19 @@ class FullSystem:
             confidences = torch.max(probs, dim=1).values * 100
             confidences = confidences.numpy()
             if confidences[0] < 96:
-                return np.array([7]), np.array([confidences[0]])
+                return np.array([5]), np.array([confidences[0]])
             preds = torch.argmax(outputs, dim=1)
             return preds, confidences
     
     def plot_IV(self, start_1, start_2, file):
-        y_pred = self.predict(file, start_1, start_2)
+        y_pred, _ = self.predict(file, start_1, start_2)
         file_name = str(file).replace("\\", "/")
         file_name = file_name.split("/")[-1]
         self.matrix_minus = 255 - self.matrix_minus.reshape((2*16 + 1, 2*16 + 1))
         plt.imshow(self.matrix_minus, cmap="gray", origin="lower")
         plt.title(f'{start_1} - {start_2} {file_name} ')
         plt.show()
-        print(f"Delta Power of both segment is {self.Power_mean}")
-        print(f"Label predicted: {y_pred}")
+        print(f"Appliance predicted: {y_pred}")
 
     def predict(self, file, start_1, start_2):
         y_pred, confidences = self.minus_and_predict(file, start_1, start_2)

@@ -1,15 +1,15 @@
-Python [3.11]
+Module requirement:
+    Python [3.11]
+    
+    PyTorch
+    sklearn
+    seaborn
 
-PyTorch
-sklearn
-seaborn
-
-NumPy
-Pandas
-Matplotlib
-scipy
-
-OpenCV
-
-pathlib
-joblib
+    NumPy
+    Pandas
+    Matplotlib
+    scipy
+    OpenCV
+    
+    pathlib
+    joblib

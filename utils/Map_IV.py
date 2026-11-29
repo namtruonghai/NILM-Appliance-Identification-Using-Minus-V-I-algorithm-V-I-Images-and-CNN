@@ -9,7 +9,7 @@ from utils.iv_image import I_V_image_binary, I_V_image_black_white
 from scipy.signal import savgol_filter
 
 PROJECT_ROOT = Path.cwd().parent  # src -> I_V_combining
-data_dir = "train_test_data/raw_data"
+data_dir = "data/raw_data"
 data_dir = PROJECT_ROOT/data_dir
 
 class I_V_data:
@@ -250,7 +250,7 @@ class MapIV_2:
         I_or, U_or = In, Un
         if self.plot == True:
             plt.scatter(Un, In, linestyle='-', color='blue', s = 12)
-            plt.title(f'V-I trajectory')
+            plt.title(f'V-I trajectory applied rearanging')
             plt.ylabel('Current (Ampe)')
             plt.xlabel('Voltage (V)')
             plt.show()
@@ -258,7 +258,7 @@ class MapIV_2:
         In, Un = self.rearange_I(In = In, Un = Un) # Rearange the curve so that the first sample start at the right phase
         if self.plot == True:
             plt.scatter(Un, In, linestyle='-', color='b', s = 12)
-            plt.title(f'V-I trajectory at {start} after smoothing {self.file}')
+            plt.title(f'V-I trajectory applied smoothing')
             plt.ylabel('Current (Ampe)')
             plt.xlabel('Voltage (V)')
             plt.show()
@@ -268,7 +268,7 @@ class MapIV_2:
         # interpolate the signal based on the list of mapped voltage
         if self.plot == True:
             plt.scatter(Un_mapped, In_mapped, color='red', s = 12)
-            plt.title(f'V-I trajectory at {start} after mapping {self.file}')
+            plt.title(f'V-I trajectory after mapping and normalization')
             plt.ylabel('Current (Ampe)')
             plt.xlabel('Voltage (V)')
             plt.show()
@@ -308,7 +308,7 @@ class MapIV_2:
             matrix = 255 - matrix.reshape((2*self.N + 1, 2*self.N + 1))
             matrix = np.array(matrix, dtype=np.uint8)
             plt.imshow(matrix, cmap="gray", origin="lower")
-            plt.title(f"{self.file}")
+            plt.title(f"V-I image conversion")
             plt.show()
         return matrix, Power_mean
 
