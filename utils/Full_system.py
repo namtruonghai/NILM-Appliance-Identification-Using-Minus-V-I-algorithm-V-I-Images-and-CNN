@@ -7,7 +7,7 @@ sys.path.append("..")
 from utils.IV_equation import MinusIV
 import torch
 import torch.nn.functional as F
-from utils.CNN_model import CNN_TwoBranch_4, CNN_General
+from utils.CNN_model import CNN_General
 from  pathlib import Path
 
 PROJECT_ROOT = Path.cwd().parent

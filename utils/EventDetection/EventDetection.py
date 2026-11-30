@@ -3,7 +3,6 @@ import numpy as np
 import os
 from .Utilis.EventDectection.QUAN import QuanDetector
 import matplotlib.pyplot as plt
-from pathlib import Path
 
 def calc_prms(U: np.ndarray, I: np.ndarray) -> float:
     return np.mean(abs(U * I))

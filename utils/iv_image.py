@@ -1,5 +1,4 @@
 import numpy as np
-import pandas as pd
 
 def distance(i1, v1, i2, v2):
     return np.sqrt((v1-v2)**2 + (i1-i2)**2)
