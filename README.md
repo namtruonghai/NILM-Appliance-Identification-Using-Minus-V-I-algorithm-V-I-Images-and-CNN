@@ -97,7 +97,12 @@ Project/
     utils/CNN_models.py                 (Model architecture)
 ```
 
-# 4. Model Architectures
+# 4. Requirement
+```text
+pip install -r requirements.txt
+```
+
+# 5. Model Architectures
 ```text
 Five CNN architectures are developed and evaluated in this research.
 Model
@@ -110,7 +115,7 @@ Model 4         More complex CNN with two convolutional layers and additional fu
 The architectures are implemented in utils/CNN_model.py.
 ```
 
-# 5. Data Augmentation
+# 6. Data Augmentation
 ```text
 Several data augmentation techniques are investigated to improve model generalization:
 Random Affine Transformation
@@ -120,7 +125,7 @@ Elastic Distortion
 The augmented datasets are used to train and evaluate the CNN models.
 ```
 
-# 6. Appliance measured
+# 7. Appliance measured
 ```text
 The classification system supports the following appliance labels:
 Appliance   Label
