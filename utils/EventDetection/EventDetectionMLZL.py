@@ -22,7 +22,7 @@ def plt_event_window(power_array, sampling_rate, start_idx, end_idx, idx):
     plt.title(f"Power with Event Window at idx={idx}")
     plt.xlabel("Time (s)")
     plt.ylabel("Power (W)")
-    plt.ylim(bottom=power_array.min())  # ✅ chỉ hiển thị từ giá trị nhỏ nhất
+    plt.ylim(bottom=power_array.min())
     plt.grid(True)
     plt.legend()
     plt.tight_layout()
@@ -39,22 +39,19 @@ class EventDetectionMLZL:
 
         self.SAMPLING_RATE = 1000 
         self.SAMPLE_PER_IMAGE = 500
-        # -----------Tham số bộ phát hiện sự kiện------------------------------
-        self.EVENT_SAMPLING_RATE = 100   # Tần số lấy mẫu cho bộ phát hiện sự kiện
+        self.EVENT_SAMPLING_RATE = 100
         self.WINDOW_SEC = 4       
         self.P_THRESHOLD = 15           
         self.DERIV_THRESHOLD = 10
         self.LONG_TRANS_LIMIT = 2
-        self.P_EVENT_BUFFER = []                                 # Mảng lưu giá trị tính trung bình cho bộ phát hiện sự kiên
+        self.P_EVENT_BUFFER = []
         self.P_EVENT_BUFFER_LEN = self.SAMPLING_RATE // self.EVENT_SAMPLING_RATE
-        #--------------- Tham số loại event giả-------------------
         self.EVENT_TIME_LIMIT_COMMMON = 5
         self.delta_P_threshold = 20
         self.last_event_time = - 1
         self.KALMAN_Q = 0.01
         self.KALMAN_R = 100
         self.kalman = KalmanFilter(self.KALMAN_Q, self.KALMAN_R, self.Power[0], 1)
-        # Khởi tạo bộ phát hiện sự kiện
         self.eventDetection = MLZL(int(self.WINDOW_SEC * self.EVENT_SAMPLING_RATE),
                            self.P_THRESHOLD,
                            self.EVENT_TIME_LIMIT_COMMMON,self.DERIV_THRESHOLD,self.LONG_TRANS_LIMIT,self.EVENT_SAMPLING_RATE)
@@ -92,16 +89,13 @@ class EventDetectionMLZL:
                             if label == "null" or label is None:
                                 continue
 
-                            # --- Kiểm tra thời gian giới hạn ---
                             delta_time = (idx - self.last_event_time) / self.SAMPLING_RATE
                             accept_event = True
 
-                            if self.last_event_time >= 0:  # phải có event trước mới so sánh được
-                                # 0. Event quá gần nhau
+                            if self.last_event_time >= 0:
                                 if delta_time <= self.EVENT_TIME_LIMIT_COMMMON:
                                     accept_event = False
                                     #print("fake event")
-                            # Nếu event thật
                             if accept_event:
                                 self.last_event_time = idx
                                 if plot:
